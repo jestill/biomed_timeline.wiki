@@ -6,6 +6,7 @@ Welcome to the biomed_timeline wiki! Currently just hosting the to do list.
 
 - [ ] GFF/GTF
 - [ ] VCF
+- [ ] GVF
 - [ ] game-xml
 - [ ] chado-xml
 - [X] SEND
