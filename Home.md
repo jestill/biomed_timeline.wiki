@@ -6,6 +6,7 @@ These are an abstract representation of a subject area of interest, complete eno
 http://wiki.hl7.org/index.php?title=Domain_Analysis_Model. In general these are conceptual models.
 
 ## Data Models
+
 These are relational data models designed for storage of research data. This is currently a mix of logical models and physical models.
 
 ## Data Exchange Standards
