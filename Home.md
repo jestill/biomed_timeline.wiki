@@ -21,6 +21,7 @@ These are standard models designed for facilitating data exchange.
 - [ ] [FASTA](http://en.wikipedia.org/wiki/FASTA_format)
 - [ ] [FASTQ](http://en.wikipedia.org/wiki/FASTQ_format)
 - [ ] [BAM/SAM](https://samtools.github.io/hts-specs/SAMv1.pdf)
+- [ ] [FHIR](http://www.hl7.org/fhir/)
 - [ ] cts2 - common terminology standards.
 
 ## Terminologies
