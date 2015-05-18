@@ -1,13 +1,17 @@
-Welcome to the biomed_timeline wiki! Currently just hosting the to do list.
+Welcome to the biomed_timeline wiki! This includes information on mapping data models and terminologies used to store and exchange data in biomedical research.
 
 ## Domain Analysis Models
 
 These are an abstract representation of a subject area of interest, complete enough to allow instantiation of all necessary concrete classes needed to develop child design artifacts
 http://wiki.hl7.org/index.php?title=Domain_Analysis_Model
 
-## Domain Data Models
+## Relational Data Models
+These are relational data models designed for storage of research data.
 
-## Data Exchange Standards to add to timeline
+## Data Exchange Standards
+These are standard models designed for facilitating data exchange.
+
+### To add to timeline
 
 - [ ] [GFF/GTF](http://www.sequenceontology.org/gff3.shtml)
 - [ ] [VCF](http://www.1000genomes.org/wiki/analysis/variant%20call%20format/vcf-variant-call-format-version-41)
@@ -18,7 +22,9 @@ http://wiki.hl7.org/index.php?title=Domain_Analysis_Model
 - [ ] [FASTA](http://en.wikipedia.org/wiki/FASTQ_format)
 - [ ] [BAM/SAM](https://samtools.github.io/hts-specs/SAMv1.pdf)
 - [ ] cts2 - common terminology standards.
-- [X] SEND
 
+## Terminologies
 
-## Terminologies to add to timeline
+### To add to timeline
+
+These are terminologies are multiple points along the semantic spectrum that facilitate semantic interoperability of research data.
