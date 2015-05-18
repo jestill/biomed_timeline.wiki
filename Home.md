@@ -37,6 +37,7 @@ These are standard models designed for facilitating data exchange.
 - [ ] [BAM/SAM](https://samtools.github.io/hts-specs/SAMv1.pdf)
 - [ ] [FHIR](http://www.hl7.org/fhir/)
 - [ ] cts2 - common terminology standards.
+- [ ] [HL7 CDA](http://en.wikipedia.org/wiki/Clinical_Document_Architecture)
 
 ## Terminologies
 
