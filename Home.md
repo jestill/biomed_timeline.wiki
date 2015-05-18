@@ -3,10 +3,10 @@ Welcome to the biomed_timeline wiki! This includes information on mapping data m
 ## Domain Analysis Models
 
 These are an abstract representation of a subject area of interest, complete enough to allow instantiation of all necessary concrete classes needed to develop child design artifacts
-http://wiki.hl7.org/index.php?title=Domain_Analysis_Model
+http://wiki.hl7.org/index.php?title=Domain_Analysis_Model. In general these are conceptual models.
 
-## Relational Data Models
-These are relational data models designed for storage of research data.
+## Data Models
+These are relational data models designed for storage of research data. This is currently a mix of logical models and physical models.
 
 ## Data Exchange Standards
 These are standard models designed for facilitating data exchange.
