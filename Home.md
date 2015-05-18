@@ -11,7 +11,10 @@ These are relational data models designed for storage of research data. This is 
 ## Data Exchange Standards
 These are standard models designed for facilitating data exchange.
 
-### To add to timeline
+#### In Process
+- [] HMORN VDB - Potentially needs some details in changes over time.
+
+#### To add to timeline
 
 - [ ] [GFF/GTF](http://www.sequenceontology.org/gff3.shtml)
 - [ ] [VCF](http://www.1000genomes.org/wiki/analysis/variant%20call%20format/vcf-variant-call-format-version-41)
@@ -25,6 +28,10 @@ These are standard models designed for facilitating data exchange.
 - [ ] cts2 - common terminology standards.
 
 ## Terminologies
+
+#### In Process
+
+- [ ] CPT
 
 ### To add to timeline
 
