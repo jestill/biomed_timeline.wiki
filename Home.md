@@ -1,4 +1,4 @@
-Welcome to the biomed_timeline wiki! This includes information on mapping data models and terminologies used to store and exchange data in biomedical research. This includes models used in basic, clinical and translation research sciences.
+Welcome to the biomed_timeline wiki! This includes information on mapping data models and terminologies used to store and exchange data in biomedical research. This includes models used in basic, clinical and translation research sciences. For additional standards see https://www.biosharing.org/.
 
 ## Domain Analysis Models
 
