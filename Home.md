@@ -28,6 +28,7 @@ These are standard models designed for facilitating data exchange.
 
 #### To add to timeline
 
+
 - [ ] [GFF/GTF](http://www.sequenceontology.org/gff3.shtml)
 - [ ] [VCF](http://www.1000genomes.org/wiki/analysis/variant%20call%20format/vcf-variant-call-format-version-41)
 - [ ] [GVF](http://www.sequenceontology.org/resources/gvf.html)
@@ -44,6 +45,9 @@ These are standard models designed for facilitating data exchange.
 ## Terminologies
 
 #### To add
+
+- [ ] BioTop
+- [ ] TMO - Translational Medicine Ontology [pub](http://www.ncbi.nlm.nih.gov/pubmed/21624155)
 - [ ] [BFO - Basic Formal Ontology](http://ifomis.uni-saarland.de/bfo/)
 - [ ] [SIO - Semanticscience Integrated Ontology](https://code.google.com/p/semanticscience/wiki/SIO). An upper level ontology that GFVO is built upon. [pub](http://www.jbiomedsem.com/content/5/1/14)
 - [ ] [NDC - VA](http://en.wikipedia.org/wiki/National_Drug_Code)
