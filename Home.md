@@ -48,6 +48,7 @@ These are standard models designed for facilitating data exchange.
 - [ ] [OCRe Ontology of Clinical Research](http://www.sciencedirect.com/science/article/pii/S1532046413001792)
 - [ ] [BFO - Basic Formal Ontology](http://ifomis.uni-saarland.de/bfo/)
 - [ ] [ICO - Informed Consent Ontology](https://code.google.com/p/ico-ontology/)
+- [ ] [schema.org](https://schema.org/docs/gs.html)
 
 #### In Process
 
