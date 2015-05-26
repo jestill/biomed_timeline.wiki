@@ -7,7 +7,7 @@ http://wiki.hl7.org/index.php?title=Domain_Analysis_Model. In general these are 
 
 ### To add
 
-- [ ] [HL7 RIM](http://www.hl7.org/implement/standards/rim.cfm)
+- [X] [HL7 RIM](http://www.hl7.org/implement/standards/rim.cfm)
 
 ## Data Models
 
