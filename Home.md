@@ -50,7 +50,7 @@ These are standard models designed for facilitating data exchange.
 - [ ] [BFO - Basic Formal Ontology](http://ifomis.uni-saarland.de/bfo/)
 - [ ] [ICO - Informed Consent Ontology](https://code.google.com/p/ico-ontology/)
 - [X] [schema.org](https://schema.org/docs/gs.html) with a focus on [meddocs](https://schema.org/docs/meddocs.html)
-- [ ] [GFVO - Genomic Feature Variation Ontology](https://github.com/BioInterchange/Ontologies) with merger of GFF3O and GVF1O [pub](https://peerj.com/articles/933/) and [source](http://bioportal.bioontology.org/ontologies/GFVO)
+- [X] [GFVO - Genomic Feature Variation Ontology](https://github.com/BioInterchange/Ontologies) with merger of GFF3O and GVF1O [pub](https://peerj.com/articles/933/) and [source](http://bioportal.bioontology.org/ontologies/GFVO)
 
 #### In Process
 
