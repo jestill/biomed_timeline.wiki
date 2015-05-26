@@ -16,6 +16,7 @@ These are relational data models designed for storage of research data. This is 
 ### To add to pipeline
 
 - [ ] [STRIDE] (http://med.stanford.edu/scci/research/stride.html). See also [pub](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2815452/)
+- [ ] [HSDB ](http://hsdbwiki.org/index.php/HSDB_Collaborative_Wiki). See also [pubs](http://hsdbwiki.org/index.php/HSDB_Wiki#Articles_and_Reference_Materials)
 
 
 ## Data Exchange Standards
