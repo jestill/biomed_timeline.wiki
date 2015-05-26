@@ -36,7 +36,7 @@ These are standard models designed for facilitating data exchange.
 - [ ] [chado-xml](http://gmod.org/wiki/Chado_XML)
 - [ ] [FASTA](http://en.wikipedia.org/wiki/FASTA_format)
 - [ ] [FASTQ](http://en.wikipedia.org/wiki/FASTQ_format)
-- [ ] [BAM/SAM](https://samtools.github.io/hts-specs/SAMv1.pdf)
+- [X] [BAM/SAM](https://samtools.github.io/hts-specs/SAMv1.pdf)
 - [ ] [FHIR](http://www.hl7.org/fhir/)
 - [ ] cts2 - common terminology standards.
 - [ ] [HL7 CDA](http://en.wikipedia.org/wiki/Clinical_Document_Architecture)
