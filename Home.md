@@ -29,7 +29,7 @@ These are standard models designed for facilitating data exchange.
 #### To add to timeline
 
 
-- [ ] [GFF/GTF](http://www.sequenceontology.org/gff3.shtml)
+- [x] [GFF/GTF](http://www.sequenceontology.org/gff3.shtml)
 - [ ] [VCF](http://www.1000genomes.org/wiki/analysis/variant%20call%20format/vcf-variant-call-format-version-41)
 - [ ] [GVF](http://www.sequenceontology.org/resources/gvf.html)
 - [ ] [game-xml](http://www.xml.com/pub/r/946)
