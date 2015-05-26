@@ -40,6 +40,7 @@ These are standard models designed for facilitating data exchange.
 - [ ] cts2 - common terminology standards.
 - [ ] [HL7 CDA](http://en.wikipedia.org/wiki/Clinical_Document_Architecture)
 
+
 ## Terminologies
 
 #### To add
@@ -48,7 +49,8 @@ These are standard models designed for facilitating data exchange.
 - [ ] [OCRe Ontology of Clinical Research](http://www.sciencedirect.com/science/article/pii/S1532046413001792)
 - [ ] [BFO - Basic Formal Ontology](http://ifomis.uni-saarland.de/bfo/)
 - [ ] [ICO - Informed Consent Ontology](https://code.google.com/p/ico-ontology/)
-- [ ] [schema.org](https://schema.org/docs/gs.html) with a focus on [meddocs](https://schema.org/docs/meddocs.html)
+- [X] [schema.org](https://schema.org/docs/gs.html) with a focus on [meddocs](https://schema.org/docs/meddocs.html)
+- [ ] [GFVO - Genomic Feature Variation Ontology](https://github.com/BioInterchange/Ontologies) with merger of GFF3O and GVF1O [pub](https://peerj.com/articles/933/)
 
 #### In Process
 
