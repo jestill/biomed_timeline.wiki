@@ -46,6 +46,8 @@ These are standard models designed for facilitating data exchange.
 - [ ] [NDC - VA](http://en.wikipedia.org/wiki/National_Drug_Code)
 - [ ] [CDISC Controlled Terminology](http://www.cdisc.org/terminology)
 - [ ] [OCRe Ontology of Clinical Research](http://www.sciencedirect.com/science/article/pii/S1532046413001792)
+- [ ] [BFO - Basic Formal Ontology](http://ifomis.uni-saarland.de/bfo/)
+- [ ] [ICO - Informed Consent Ontology](https://code.google.com/p/ico-ontology/)
 
 #### In Process
 
