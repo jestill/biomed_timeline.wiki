@@ -34,8 +34,8 @@ These are standard models designed for facilitating data exchange.
 - [ ] [GVF](http://www.sequenceontology.org/resources/gvf.html)
 - [ ] [game-xml](http://www.xml.com/pub/r/946)
 - [ ] [chado-xml](http://gmod.org/wiki/Chado_XML)
-- [ ] [FASTA](http://en.wikipedia.org/wiki/FASTA_format)
-- [ ] [FASTQ](http://en.wikipedia.org/wiki/FASTQ_format)
+- [X] [FASTA](http://en.wikipedia.org/wiki/FASTA_format)
+- [X] [FASTQ](http://en.wikipedia.org/wiki/FASTQ_format)
 - [X] [BAM/SAM](https://samtools.github.io/hts-specs/SAMv1.pdf)
 - [ ] [FHIR](http://www.hl7.org/fhir/)
 - [ ] cts2 - common terminology standards.
