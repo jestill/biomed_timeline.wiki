@@ -40,6 +40,8 @@ These are standard models designed for facilitating data exchange.
 - [ ] [FHIR](http://www.hl7.org/fhir/)
 - [ ] cts2 - common terminology standards.
 - [ ] [HL7 CDA](http://en.wikipedia.org/wiki/Clinical_Document_Architecture)
+- [ ] [HCPCS](https://en.wikipedia.org/wiki/Healthcare_Common_Procedure_Coding_System)
+- [ ] [NDCs - National Drug Codes](https://en.wikipedia.org/wiki/National_Drug_Code) 
 
 
 ## Terminologies
