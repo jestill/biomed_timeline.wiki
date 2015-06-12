@@ -48,6 +48,7 @@ These are standard models designed for facilitating data exchange.
 
 #### To add
 
+- [ ] [INSDC Feature Table](http://www.insdc.org/documents/feature_table.html)
 - [ ] BioTop
 - [ ] TMO - [Translational Medicine Ontology](https://code.google.com/p/translationalmedicineontology/) with [pub](http://www.ncbi.nlm.nih.gov/pubmed/21624155)
 - [ ] [BFO - Basic Formal Ontology](http://ifomis.uni-saarland.de/bfo/)
