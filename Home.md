@@ -61,6 +61,7 @@ These are standard models designed for facilitating data exchange.
 - [X] [schema.org](https://schema.org/docs/gs.html) with a focus on [meddocs](https://schema.org/docs/meddocs.html)
 - [X] [GFVO - Genomic Feature Variation Ontology](https://github.com/BioInterchange/Ontologies) with merger of GFF3O and GVF1O [pub](https://peerj.com/articles/933/) and [source](http://bioportal.bioontology.org/ontologies/GFVO)
 - [X] [NCI Thesaurus](https://wiki.nci.nih.gov/display/EVS/NCI+Thesaurus+%28NCIt%29)
+- [ ] [MeDRA](http://www.meddra.org/sites/default/files/guidance/file/whatsnew_16_1_english.pdf)
 
 #### In Process
 
